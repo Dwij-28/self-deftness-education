@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self Deftness Development Education | Tailoring, Beauty, Computer (RS-CIT, Tally) &amp; Open Board Classes</title>
+<meta name="description" content="Practical training in tailoring, beauty &amp; parlour, computer courses (RS-CIT, Tally) and support for 10th, 12th &amp; degree through open board.">
+
+<!--
+  ============================================================
+  QUICK EDIT GUIDE - search for these words to customise:
+  1. "Disha Skill Academy"  -> replace with your institute's name (appears in header, hero, footer, title tag, meta description)
+  2. "YOUR_FORM_ID"          -> your Formspree form ID (see instructions in chat)
+  3. "123 Main Road"         -> your real address, phone, email, hours
+  4. "10+ yrs / 500+ / 6"    -> your real numbers in the About/Stats section
+  ============================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#FAFAF6;
+    --rule: rgba(140,170,210,0.16);
+    --ink:#1F2630;
+    --ink-soft:#5C6672;
+    --border: rgba(31,38,48,0.10);
+    --red:#D1453B;
+    --red-tint:#FBEAE8;
+    --gold:#E0A23A;
+    --gold-tint:#FBF2E2;
+    --teal:#2F8C82;
+    --teal-tint:#E6F4F2;
+    --green:#5B8C3E;
+    --green-tint:#EFF5E9;
+    --blue:#3C5A8A;
+    --blue-tint:#E8EEF6;
+    --rose:#D9799E;
+    --rose-tint:#FBEAF0;
+  }
+
+  *{ box-sizing:border-box; }
+
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:84px;
+  }
+
+  body{
+    margin:0;
+    font-family:'Work Sans', sans-serif;
+    color:var(--ink);
+    background-color:var(--paper);
+    background-image: repeating-linear-gradient(to bottom, transparent, transparent 35px, var(--rule) 35px, var(--rule) 36px);
+    line-height:1.65;
+    font-size:16px;
+  }
+
+  img,svg{ display:block; }
+
+  /* ---------- Binder spine (fixed decorative margin) ---------- */
+  .binder-spine{
+    position:fixed;
+    top:0; bottom:0; left:0;
+    width:64px;
+    pointer-events:none;
+    z-index:1;
+  }
+  .binder-spine::before{
+    content:'';
+    position:absolute;
+    left:44px; top:0; bottom:0;
+    width:2px;
+    background:var(--red);
+    opacity:0.55;
+  }
+  .binder-spine::after{
+    content:'';
+    position:absolute;
+    left:26px; top:90px; bottom:40px;
+    width:16px;
+    background-image: radial-gradient(circle, rgba(31,38,48,0.14) 0 6px, transparent 7px);
+    background-size:16px 130px;
+    background-repeat:repeat-y;
+  }
+  @media (max-width:760px){
+    .binder-spine{ display:none; }
+  }
+
+  /* ---------- Layout ---------- */
+  .container{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 28px 0 96px;
+  }
+  @media (max-width:760px){
+    .container{ padding:0 20px; }
+  }
+
+  section{ padding:80px 0; position:relative; }
+  @media (max-width:760px){
+    section{ padding:52px 0; }
+  }
+
+  h1,h2,h3{
+    font-family:'Newsreader', serif;
+    line-height:1.15;
+    margin:0;
+    color:var(--ink);
+  }
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    color:var(--red);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin:0 0 18px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:8px; height:8px;
+    border-radius:50%;
+    background:var(--red);
+    display:inline-block;
+  }
+
+  .note{
+    font-family:'Kalam', cursive;
+    color:var(--red);
+    font-size:1.05rem;
+    display:inline-block;
+    transform:rotate(-4deg);
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Work Sans', sans-serif;
+    font-weight:600;
+    font-size:1rem;
+    padding:13px 26px;
+    border-radius:6px;
+    text-decoration:none;
+    border:1.5px solid transparent;
+    cursor:pointer;
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn-primary{
+    background:var(--red);
+    color:#fff;
+    box-shadow:0 2px 0 rgba(0,0,0,0.08);
+  }
+  .btn-primary:hover{ box-shadow:0 4px 10px rgba(209,69,59,0.28); }
+  .btn-secondary{
+    background:transparent;
+    color:var(--ink);
+    border-color:var(--border);
+  }
+  .btn-secondary:hover{ border-color:var(--ink); }
+
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+    outline:2px solid var(--red);
+    outline-offset:2px;
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:20;
+    background:rgba(250,250,246,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 0;
+    position:relative;
+  }
+  .brand{
+    font-family:'Newsreader', serif;
+    font-weight:700;
+    font-size:1.35rem;
+    color:var(--ink);
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .brand-mark{
+    width:34px; height:34px;
+    border-radius:7px;
+    background:var(--red);
+    color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Newsreader', serif;
+    font-weight:700;
+    font-size:1.1rem;
+    flex-shrink:0;
+  }
+  nav ul{
+    display:flex;
+    gap:32px;
+    list-style:none;
+    margin:0; padding:0;
+  }
+  nav a{
+    color:var(--ink);
+    text-decoration:none;
+    font-weight:500;
+    font-size:0.95rem;
+  }
+  nav a:hover{ color:var(--red); }
+  .nav-right{ display:flex; align-items:center; gap:24px; }
+  .nav-toggle{
+    display:none;
+    background:none; border:none; cursor:pointer;
+    padding:6px; color:var(--ink);
+  }
+
+  @media (max-width:760px){
+    .nav-toggle{ display:block; }
+    nav{
+      display:none;
+      position:absolute;
+      top:100%; left:0; right:0;
+      background:var(--paper);
+      border-bottom:1px solid var(--border);
+      padding:20px;
+    }
+    nav.open{ display:block; }
+    nav ul{ flex-direction:column; gap:18px; }
+    .nav-right .btn{ display:none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{ padding-top:72px; padding-bottom:64px; }
+  .hero h1{
+    font-size:clamp(2.4rem, 6vw, 4.2rem);
+    font-weight:600;
+    max-width:14ch;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--red);
+  }
+  .hero p{
+    margin:24px 0 0;
+    max-width:560px;
+    color:var(--ink-soft);
+    font-size:1.12rem;
+  }
+  .hero-ctas{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+    margin-top:36px;
+  }
+
+  /* ---------- About / Stats ---------- */
+  #about p.lead{
+    max-width:680px;
+    font-size:1.08rem;
+    color:var(--ink-soft);
+  }
+  .stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+    margin-top:40px;
+  }
+  @media (max-width:760px){
+    .stats-grid{ grid-template-columns:repeat(2,1fr); }
+  }
+  .stat{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:22px 20px;
+  }
+  .stat .num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:1.5rem;
+    font-weight:500;
+    color:var(--ink);
+  }
+  .stat .label{
+    color:var(--ink-soft);
+    font-size:0.88rem;
+    margin-top:6px;
+  }
+
+  /* ---------- Courses ---------- */
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:16px;
+  }
+  .section-head p{
+    color:var(--ink-soft);
+    max-width:46ch;
+    margin:10px 0 0;
+  }
+  .courses-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin-top:44px;
+  }
+  @media (max-width:980px){
+    .courses-grid{ grid-template-columns:repeat(2,1fr); }
+  }
+  @media (max-width:620px){
+    .courses-grid{ grid-template-columns:1fr; }
+  }
+  .course-card{
+    position:relative;
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:32px 24px 24px;
+    overflow:hidden;
+  }
+  .course-card::before{
+    content:'';
+    position:absolute;
+    top:0; left:24px;
+    width:56px; height:6px;
+    background:var(--accent);
+    border-radius:0 0 4px 4px;
+  }
+  .course-icon{
+    width:44px; height:44px;
+    border-radius:50%;
+    background:var(--accent-tint);
+    color:var(--accent);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:18px;
+  }
+  .course-icon svg{ width:22px; height:22px; }
+  .course-card h3{
+    font-size:1.28rem;
+    font-weight:600;
+    margin-bottom:4px;
+  }
+  .course-tagline{
+    font-family:'Newsreader', serif;
+    font-style:italic;
+    font-size:0.98rem;
+    color:var(--accent);
+    margin:0 0 12px;
+  }
+  .course-card p.desc{
+    color:var(--ink-soft);
+    font-size:0.95rem;
+    margin:0;
+  }
+  .course-meta{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    color:var(--ink-soft);
+    margin-top:18px;
+    padding-top:16px;
+    border-top:1px dashed var(--border);
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+
+  .tab-stitching{ --accent:var(--blue); --accent-tint:var(--blue-tint); }
+  .tab-beauty{ --accent:var(--rose); --accent-tint:var(--rose-tint); }
+  .tab-computer{ --accent:var(--teal); --accent-tint:var(--teal-tint); }
+  .tab-tally{ --accent:var(--green); --accent-tint:var(--green-tint); }
+  .tab-board{ --accent:var(--red); --accent-tint:var(--red-tint); }
+  .tab-degree{ --accent:var(--gold); --accent-tint:var(--gold-tint); }
+
+  /* ---------- Why us ---------- */
+  .why-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px 36px;
+    margin-top:44px;
+  }
+  @media (max-width:640px){
+    .why-grid{ grid-template-columns:1fr; }
+  }
+  .why-item{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+  }
+  .why-check{
+    flex-shrink:0;
+    width:28px; height:28px;
+    border-radius:50%;
+    background:var(--red-tint);
+    color:var(--red);
+    display:flex; align-items:center; justify-content:center;
+    margin-top:2px;
+  }
+  .why-check svg{ width:14px; height:14px; }
+  .why-item h4{
+    margin:0 0 4px;
+    font-size:1.02rem;
+    font-weight:600;
+  }
+  .why-item p{
+    margin:0;
+    color:var(--ink-soft);
+    font-size:0.94rem;
+  }
+
+  /* ---------- Enroll ---------- */
+  .enroll-grid{
+    display:grid;
+    grid-template-columns:1fr 1.3fr;
+    gap:44px;
+    margin-top:44px;
+    align-items:start;
+  }
+  @media (max-width:860px){
+    .enroll-grid{ grid-template-columns:1fr; }
+  }
+  .contact-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:30px;
+  }
+  .contact-card h3{ font-size:1.2rem; margin-bottom:6px; }
+  .contact-card dl{ margin:18px 0 0; }
+  .contact-card dt{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    color:var(--ink-soft);
+    margin-top:18px;
+  }
+  .contact-card dt:first-child{ margin-top:0; }
+  .contact-card dd{
+    margin:4px 0 0;
+    font-size:1rem;
+  }
+  .contact-card .note{ margin-top:24px; }
+
+  .form-card{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:32px;
+  }
+  .form-row{ margin-bottom:18px; }
+  .form-row-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+  }
+  @media (max-width:520px){
+    .form-row-2{ grid-template-columns:1fr; }
+  }
+  label{
+    display:block;
+    font-size:0.86rem;
+    font-weight:500;
+    margin-bottom:6px;
+  }
+  input, select, textarea{
+    width:100%;
+    padding:11px 14px;
+    border:1px solid var(--border);
+    border-radius:6px;
+    font-family:inherit;
+    font-size:1rem;
+    background:#fff;
+    color:var(--ink);
+  }
+  textarea{ resize:vertical; min-height:90px; }
+
+  .form-msg{
+    padding:14px 16px;
+    border-radius:6px;
+    margin-top:18px;
+    font-size:0.95rem;
+  }
+  .form-msg.success{
+    background:var(--green-tint);
+    color:var(--green);
+    border:1px solid rgba(91,140,62,0.3);
+  }
+  .form-msg.error{
+    background:var(--red-tint);
+    color:var(--red);
+    border:1px solid rgba(209,69,59,0.3);
+  }
+  [hidden]{ display:none !important; }
+
+  /* ---------- Footer ---------- */
+  footer{
+    border-top:1px solid var(--border);
+    padding:48px 0 36px;
+  }
+  .footer-grid{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:32px;
+  }
+  .footer-grid h4{
+    font-family:'Newsreader', serif;
+    font-size:1.15rem;
+    margin:0 0 12px;
+  }
+  .footer-grid ul{
+    list-style:none;
+    margin:0; padding:0;
+    display:flex; flex-direction:column; gap:8px;
+  }
+  .footer-grid a{ color:var(--ink-soft); text-decoration:none; font-size:0.95rem; }
+  .footer-grid a:hover{ color:var(--red); }
+  .footer-bottom{
+    margin-top:36px;
+    padding-top:20px;
+    border-top:1px solid var(--border);
+    font-size:0.85rem;
+    color:var(--ink-soft);
+  }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{
+    opacity:0;
+    transform:translateY(16px);
+    transition:opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity:1; transform:none; transition:none; }
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+
+<div class="binder-spine" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="container">
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-mark">S</span>
+        Self Deftness Development Education
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="24" height="24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#enroll">Enroll</a></li>
+        </ul>
+      </nav>
+      <div class="nav-right">
+        <a href="#enroll" class="btn btn-primary">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Admissions open for new batches</p>
+      <h1>Your next chapter <em>starts here.</em></h1>
+      <p>
+        Practical training in tailoring, beauty &amp; parlour, and computer courses
+        — including RS-CIT and Tally — plus guidance for your 10th, 12th and degree
+        through the open board. Learn at your own pace, with hands-on practice from day one.
+      </p>
+      <div class="hero-ctas">
+        <a href="#courses" class="btn btn-secondary">View Courses</a>
+        <a href="#enroll" class="btn btn-primary">Enroll Now</a>
+        <span class="note">✓ new batches every month</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / STATS ============ -->
+  <section id="about">
+    <div class="container reveal">
+      <p class="eyebrow">About us</p>
+      <h2>A community classroom for practical skills</h2>
+      <p class="lead">
+        For over a decade, we've helped students, homemakers and working
+        professionals in our community build practical skills and complete
+        their education — in small batches, with personal attention, and
+        equipment you actually get to practice on.
+      </p>
+
+      <!-- EDIT: update with your real numbers -->
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="num">6</div>
+          <div class="label">Courses to choose from</div>
+        </div>
+        <div class="stat">
+          <div class="num">10+ yrs</div>
+          <div class="label">Teaching experience</div>
+        </div>
+        <div class="stat">
+          <div class="num">500+</div>
+          <div class="label">Students trained</div>
+        </div>
+        <div class="stat">
+          <div class="num">Morning–Evening</div>
+          <div class="label">Flexible batch timings</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COURSES ============ -->
+  <section id="courses">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Our courses</p>
+          <h2>What you can learn here</h2>
+          <p>Six practical paths — pick one, or combine a skill course with exam support.</p>
+        </div>
+      </div>
+
+      <div class="courses-grid">
+
+        <!-- Stitching -->
+        <div class="course-card tab-stitching reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="1"/><line x1="6" y1="8" x2="18" y2="8"/><line x1="6" y1="12" x2="18" y2="12"/><line x1="6" y1="16" x2="18" y2="16"/><path d="M18 16c4 2 4 6 0 6"/></svg>
+          </div>
+          <h3>Stitching &amp; Tailoring</h3>
+          <p class="course-tagline">From first stitch to your own boutique</p>
+          <p class="desc">Hand &amp; machine stitching, pattern cutting, blouse and dress designing, alterations and embroidery basics — taught on real machines with one-on-one guidance.</p>
+          <div class="course-meta">
+            <span>Duration: 3–6 months</span>
+            <span>Beginner friendly · Machines provided</span>
+          </div>
+        </div>
+
+        <!-- Beauty -->
+        <div class="course-card tab-beauty reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><line x1="8.5" y1="7.5" x2="20" y2="19"/><line x1="8.5" y1="16.5" x2="20" y2="5"/></svg>
+          </div>
+          <h3>Beauty &amp; Parlour</h3>
+          <p class="course-tagline">Skills that work from day one</p>
+          <p class="desc">Facials, hair styling &amp; cutting, bridal makeup, threading, manicure-pedicure and skincare — with supervised practice on real clients.</p>
+          <div class="course-meta">
+            <span>Duration: 2–4 months</span>
+            <span>Kit &amp; certificate included</span>
+          </div>
+        </div>
+
+        <!-- Computer / RS-CIT -->
+        <div class="course-card tab-computer reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg>
+          </div>
+          <h3>Computer Basics &amp; RS-CIT</h3>
+          <p class="course-tagline">Your first step into the digital world</p>
+          <p class="desc">MS Office, internet &amp; email, typing practice, and complete RS-CIT exam preparation with mock tests and previous papers.</p>
+          <div class="course-meta">
+            <span>Duration: 3 months</span>
+            <span>RS-CIT exam registration assistance</span>
+          </div>
+        </div>
+
+        <!-- Tally -->
+        <div class="course-card tab-tally reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="11" x2="11" y2="11"/><line x1="13" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="11" y2="15"/><line x1="13" y1="15" x2="16" y2="15"/></svg>
+          </div>
+          <h3>Tally with GST</h3>
+          <p class="course-tagline">Run the books for any business</p>
+          <p class="desc">Accounting basics, Tally Prime, billing, inventory and GST returns — practical, file-based training for bookkeeping and accounts-assistant roles.</p>
+          <div class="course-meta">
+            <span>Duration: 1.5–3 months</span>
+            <span>Hands-on, file-based practice</span>
+          </div>
+        </div>
+
+        <!-- Open board 10/12 -->
+        <div class="course-card tab-board reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6z"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg>
+          </div>
+          <h3>Open Board — Class 10 &amp; 12</h3>
+          <p class="course-tagline">Continue your studies, on your schedule</p>
+          <p class="desc">Admission guidance, study material and regular doubt-clearing classes for students completing 10th or 12th through the open / NIOS board.</p>
+          <div class="course-meta">
+            <span>Duration: as per board academic year</span>
+            <span>Form-filling help included</span>
+          </div>
+        </div>
+
+        <!-- Degree -->
+        <div class="course-card tab-degree reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5z"/><path d="M6 10.5V16c0 1.5 2.5 3 6 3s6-1.5 6-3v-5.5"/></svg>
+          </div>
+          <h3>Open University Degree</h3>
+          <p class="course-tagline">Earn your degree alongside work or family</p>
+          <p class="desc">Guidance and study support for B.A., B.Com and other open / distance-mode degree programmes — for working students and homemakers.</p>
+          <div class="course-meta">
+            <span>Duration: as per university programme</span>
+            <span>For working students &amp; homemakers</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section id="why">
+    <div class="container reveal">
+      <p class="eyebrow">Why join us</p>
+      <h2>Six reasons students choose us</h2>
+
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <div>
+            <h4>Small batches</h4>
+            <p>Individual attention so you don't get lost in a crowd.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <div>
+            <h4>Hands-on practice</h4>
+            <p>Sewing machines, salon equipment and computers available in class.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <div>
+            <h4>Friendly faculty</h4>
+            <p>Experienced teachers who explain things at your pace.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <div>
+            <h4>Flexible timings</h4>
+            <p>Morning, afternoon and evening batches to fit your day.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <div>
+            <h4>Affordable fees</h4>
+            <p>Easy instalment options available for every course.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+          <div>
+            <h4>Exam &amp; admission help</h4>
+            <p>We help with form-filling for RS-CIT, NIOS and open university.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENROLL ============ -->
+  <section id="enroll">
+    <div class="container reveal">
+      <p class="eyebrow">Get started</p>
+      <h2>Tell us what you're interested in</h2>
+      <p style="color:var(--ink-soft); max-width:50ch; margin-top:10px;">
+        Fill the form below and we'll get back to you on call or WhatsApp — usually within a day.
+      </p>
+
+      <div class="enroll-grid">
+
+        <!-- Contact card -->
+        <div class="contact-card">
+          <h3>Visit or call us</h3>
+          <p style="color:var(--ink-soft); margin:0; font-size:0.95rem;">We're happy to answer questions in person too.</p>
+          <dl>
+            <!-- EDIT: replace with your real details -->
+            <dt>Address</dt>
+            <dd>Shree nath Colony, near Hotel Atithi Palace,<br>Kherwara, Udaipur, Rajasthan, 313803</dd>
+
+            <dt>Phone / WhatsApp</dt>
+            <dd>+91 94148 32803</dd>
+
+            <dt>Email</dt>
+            <dd>mcieducation.sanjay@gamil.com</dd>
+
+            <dt>Hours</dt>
+            <dd>Mon – Sat, 9:00 AM – 7:00 PM</dd>
+          </dl>
+          <p class="note">we usually reply within 24 hours</p>
+        </div>
+
+        <!-- Form card -->
+        <div class="form-card">
+          <!--
+            ===========================================================
+            FORMSPREE SETUP:
+            1. Go to https://formspree.io and sign up free with your email.
+            2. Create a new form — Formspree gives you a form ID.
+            3. Replace YOUR_FORM_ID below with that ID.
+            4. Submit this form once after publishing — Formspree will
+               send a confirmation link to your email to verify it.
+            ===========================================================
+          -->
+          <form id="enroll-form" action="https://formspree.io/f/xykallkj" method="POST">
+            <input type="hidden" name="_subject" value="New enquiry — Self Deftness Development Education website">
+            <!-- honeypot field to catch spam bots -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="form-row-2">
+              <div class="form-row">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-row">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email (optional)</label>
+              <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-row">
+                <label for="course">Course interested in</label>
+                <select id="course" name="course" required>
+                  <option value="">Select a course</option>
+                  <option>Stitching &amp; Tailoring</option>
+                  <option>Beauty &amp; Parlour</option>
+                  <option>Computer Basics &amp; RS-CIT</option>
+                  <option>Tally with GST</option>
+                  <option>Open Board — Class 10 &amp; 12</option>
+                  <option>Open University Degree</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="timing">Preferred batch timing</label>
+                <select id="timing" name="timing">
+                  <option>Morning</option>
+                  <option>Afternoon</option>
+                  <option>Evening</option>
+                  <option>Any / Flexible</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message / questions (optional)</label>
+              <textarea id="message" name="message" placeholder="e.g. When does the next batch start?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Enquiry</button>
+
+            <div id="form-success" class="form-msg success" hidden>
+              Thanks! Your enquiry has been sent — we'll contact you soon.
+            </div>
+            <div id="form-error" class="form-msg error" hidden>
+              Something went wrong. Please try again, or call us directly.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Self Deftness Development Education</h4>
+        <p style="color:var(--ink-soft); max-width:32ch; font-size:0.95rem; margin:0;">
+          Practical skills and exam support — for your next chapter.
+        </p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#enroll">Enroll</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Shree nath colony,Kherwara, Udaipur, Rajasthan, 313803</li>
+          <li>+91 94148 32803</li>
+          <li>mcieducation.sanjay@gamil.com </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Self Deftness Development Education. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('nav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Scroll reveal
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  }
+
+  // Form submission via Formspree (AJAX)
+  const form = document.getElementById('enroll-form');
+  const successMsg = document.getElementById('form-success');
+  const errorMsg = document.getElementById('form-error');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    successMsg.hidden = true;
+    errorMsg.hidden = true;
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalText = submitBtn.textContent;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (response.ok) {
+        form.reset();
+        successMsg.hidden = false;
+      } else {
+        errorMsg.hidden = false;
+      }
+    } catch (err) {
+      errorMsg.hidden = false;
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalText;
+    }
+  });
+</script>
+
+</body>
+</html>
